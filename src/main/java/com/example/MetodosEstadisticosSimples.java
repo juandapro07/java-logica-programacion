@@ -4,7 +4,7 @@ public class MetodosEstaticosSimples {
 
  
     public static void ejemploDeclaracionLlamada() {
-        System.out.println("--- Declaración y Llamada ---");
+        System.out.println("Declaración y Llamada ");
         saludar(); 
     }
 
@@ -14,7 +14,7 @@ public class MetodosEstaticosSimples {
 
  
     public static void ejemploPasoParametros() {
-        System.out.println("--- Paso de Parámetros ---");
+        System.out.println(" Paso de Parámetros");
         mostrarSuma(5, 10);
     }
 
@@ -25,7 +25,7 @@ public class MetodosEstaticosSimples {
 
    
     public static void ejemploRetornoValores() {
-        System.out.println("--- Retorno de Valores ---");
+        System.out.println("Retorno de Valores ");
         double area = calcularAreaCirculo(5.0);
         System.out.println("El área del círculo es: " + area);
     }
@@ -36,7 +36,7 @@ public class MetodosEstaticosSimples {
 
 
     public static void ejemploSobrecarga() {
-        System.out.println("--- Sobrecarga de Métodos ---");
+        System.out.println(" Sobrecarga de Métodos");
         imprimirDato("Texto");  
         imprimirDato(100);        
     }
